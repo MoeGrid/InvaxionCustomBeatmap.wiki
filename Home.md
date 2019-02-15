@@ -1,1 +1,4 @@
-Welcome to the InvaxionCustomSpectrum wiki!
+Removed according to regulations.
+
+Thanks Aquatrax.
+
